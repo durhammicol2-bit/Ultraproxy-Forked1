@@ -1,0 +1,119 @@
+:root {
+  color-scheme: dark;
+  --bg: #0e1020;
+  --panel: #181b32;
+  --panel-alt: #21274a;
+  --text: #ecf1ff;
+  --muted: #a6b3d8;
+  --accent: #62d0ff;
+  --accent-2: #7e7bff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top right, #2a2f59, var(--bg) 45%);
+  color: var(--text);
+}
+
+.hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.hero p {
+  margin: 0.6rem 0 1.2rem;
+  color: var(--muted);
+}
+
+.toolbar {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+input,
+select {
+  background: var(--panel);
+  border: 1px solid #31385f;
+  color: var(--text);
+  border-radius: 12px;
+  padding: 0.8rem 0.9rem;
+  font-size: 1rem;
+}
+
+input {
+  min-width: 260px;
+  flex: 1;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+}
+
+.genre-block {
+  margin-bottom: 1.8rem;
+}
+
+.genre-title {
+  font-size: 1.3rem;
+  margin: 0 0 0.8rem;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.9rem;
+}
+
+.game-card {
+  background: linear-gradient(180deg, var(--panel-alt), var(--panel));
+  border: 1px solid #2f3456;
+  border-radius: 16px;
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+}
+
+.game-title {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.game-description {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  min-height: 2.6em;
+}
+
+.play-btn {
+  align-self: flex-start;
+  text-decoration: none;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #060816;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 0.45rem 0.75rem;
+}
+
+.empty-state {
+  color: var(--muted);
+  padding: 1rem;
+  border: 1px dashed #3a4269;
+  border-radius: 12px;
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arcade Galaxy | HTML Game Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>🎮 Arcade Galaxy</h1>
+      <p>Browse games by genre and launch instantly in your browser.</p>
+      <div class="toolbar">
+        <input id="searchInput" type="search" placeholder="Search games..." aria-label="Search games" />
+        <select id="genreFilter" aria-label="Filter by genre">
+          <option value="all">All genres</option>
+        </select>
+      </div>
+    </header>
+
+    <main id="gameSections"></main>
+
+    <template id="gameCardTemplate">
+      <article class="game-card">
+        <h3 class="game-title"></h3>
+        <p class="game-description"></p>
+        <a class="play-btn" target="_blank" rel="noopener noreferrer">Play now</a>
+      </article>
+    </template>
+
+    <script src="games.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
